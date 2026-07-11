@@ -1,0 +1,4 @@
+- [ ] Create `tiny_calc.py` with argv parsing. If no argument given, print `usage: tiny_calc.py <expression>` to stderr and exit 2.
+- [ ] Implement expression evaluation supporting `+`, `-`, `*`, `/`, parentheses, ints, and floats. Honor standard operator precedence.
+- [ ] Implement error handling: any malformed expression prints `error` to stderr and exits 1.
+- [ ] Add `tests/` directory with pytest cases covering each operator, precedence, parentheses, the error path, and the missing-argument path.
